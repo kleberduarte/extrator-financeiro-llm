@@ -1,0 +1,12 @@
+{
+  "titular": "Fernanda Souza Martins",
+  "cpf": "368.703.439-93",
+  "exercicio": "2025",
+  "ano_calendario": "2024",
+  "rendimentos_tributaveis": 395018.59,
+  "deducoes": 89185.33,
+  "imposto_devido": 23489.4,
+  "imposto_retido": 19053.75,
+  "saldo_imposto": 4435.65,
+  "resultado": "pagar"
+}

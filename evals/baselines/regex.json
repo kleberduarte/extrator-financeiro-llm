@@ -1,0 +1,299 @@
+{
+  "motor": "regex",
+  "modelo": null,
+  "repeticoes": 1,
+  "gerado_em": "2026-12-03T01:38:27+00:00",
+  "agregado": {
+    "acuracia_campos": 0.6428571428571429,
+    "f1_transacoes": 0.6428571428571429,
+    "grounding": 0.6428571428571429,
+    "consistencia": 0.6428571428571429,
+    "exato": 0.6428571428571429,
+    "custo_brl_medio_por_documento": 0.0,
+    "latencia_p50_s": 0.0010358000872656703,
+    "latencia_p95_s": 0.0016271799802780149,
+    "erros": 5
+  },
+  "casos": {
+    "extrato_a_01": {
+      "tipo": "extrato_bancario",
+      "layout": "A",
+      "rodadas": [
+        {
+          "metricas": {
+            "acuracia_campos": 1.0,
+            "f1_transacoes": 1.0,
+            "grounding": 1.0,
+            "consistencia": 1.0,
+            "exato": 1.0
+          },
+          "custo_brl": 0,
+          "latencia_s": 0.0010358000872656703,
+          "tentativas": 1,
+          "falhas_grounding": [],
+          "erro": null
+        }
+      ]
+    },
+    "extrato_a_02": {
+      "tipo": "extrato_bancario",
+      "layout": "A",
+      "rodadas": [
+        {
+          "metricas": {
+            "acuracia_campos": 1.0,
+            "f1_transacoes": 1.0,
+            "grounding": 1.0,
+            "consistencia": 1.0,
+            "exato": 1.0
+          },
+          "custo_brl": 0,
+          "latencia_s": 0.0010932000586763024,
+          "tentativas": 1,
+          "falhas_grounding": [],
+          "erro": null
+        }
+      ]
+    },
+    "extrato_a_03": {
+      "tipo": "extrato_bancario",
+      "layout": "A",
+      "rodadas": [
+        {
+          "metricas": {
+            "acuracia_campos": 1.0,
+            "f1_transacoes": 1.0,
+            "grounding": 1.0,
+            "consistencia": 1.0,
+            "exato": 1.0
+          },
+          "custo_brl": 0,
+          "latencia_s": 0.0019712999928742647,
+          "tentativas": 1,
+          "falhas_grounding": [],
+          "erro": null
+        }
+      ]
+    },
+    "extrato_a_04": {
+      "tipo": "extrato_bancario",
+      "layout": "A",
+      "rodadas": [
+        {
+          "metricas": {
+            "acuracia_campos": 1.0,
+            "f1_transacoes": 1.0,
+            "grounding": 1.0,
+            "consistencia": 1.0,
+            "exato": 1.0
+          },
+          "custo_brl": 0,
+          "latencia_s": 0.0011109999613836408,
+          "tentativas": 1,
+          "falhas_grounding": [],
+          "erro": null
+        }
+      ]
+    },
+    "extrato_a_05": {
+      "tipo": "extrato_bancario",
+      "layout": "A",
+      "rodadas": [
+        {
+          "metricas": {
+            "acuracia_campos": 1.0,
+            "f1_transacoes": 1.0,
+            "grounding": 1.0,
+            "consistencia": 1.0,
+            "exato": 1.0
+          },
+          "custo_brl": 0,
+          "latencia_s": 0.0011048999149352312,
+          "tentativas": 1,
+          "falhas_grounding": [],
+          "erro": null
+        }
+      ]
+    },
+    "extrato_b_01": {
+      "tipo": "extrato_bancario",
+      "layout": "B",
+      "rodadas": [
+        {
+          "metricas": {
+            "acuracia_campos": 0.0,
+            "f1_transacoes": 0.0,
+            "grounding": 0.0,
+            "consistencia": 0.0,
+            "exato": 0.0
+          },
+          "custo_brl": 0.0,
+          "latencia_s": 0.0,
+          "tentativas": 0,
+          "falhas_grounding": [],
+          "erro": "ErroExtracao: padrão não encontrado: ^(.+?) - EXTRATO DE CONTA CORRENTE$"
+        }
+      ]
+    },
+    "extrato_b_02": {
+      "tipo": "extrato_bancario",
+      "layout": "B",
+      "rodadas": [
+        {
+          "metricas": {
+            "acuracia_campos": 0.0,
+            "f1_transacoes": 0.0,
+            "grounding": 0.0,
+            "consistencia": 0.0,
+            "exato": 0.0
+          },
+          "custo_brl": 0.0,
+          "latencia_s": 0.0,
+          "tentativas": 0,
+          "falhas_grounding": [],
+          "erro": "ErroExtracao: padrão não encontrado: ^(.+?) - EXTRATO DE CONTA CORRENTE$"
+        }
+      ]
+    },
+    "extrato_b_03": {
+      "tipo": "extrato_bancario",
+      "layout": "B",
+      "rodadas": [
+        {
+          "metricas": {
+            "acuracia_campos": 0.0,
+            "f1_transacoes": 0.0,
+            "grounding": 0.0,
+            "consistencia": 0.0,
+            "exato": 0.0
+          },
+          "custo_brl": 0.0,
+          "latencia_s": 0.0,
+          "tentativas": 0,
+          "falhas_grounding": [],
+          "erro": "ErroExtracao: padrão não encontrado: ^(.+?) - EXTRATO DE CONTA CORRENTE$"
+        }
+      ]
+    },
+    "irpf_a_01": {
+      "tipo": "irpf",
+      "layout": "A",
+      "rodadas": [
+        {
+          "metricas": {
+            "acuracia_campos": 1.0,
+            "f1_transacoes": 1.0,
+            "grounding": 1.0,
+            "consistencia": 1.0,
+            "exato": 1.0
+          },
+          "custo_brl": 0,
+          "latencia_s": 0.0006781999254599214,
+          "tentativas": 1,
+          "falhas_grounding": [],
+          "erro": null
+        }
+      ]
+    },
+    "irpf_a_02": {
+      "tipo": "irpf",
+      "layout": "A",
+      "rodadas": [
+        {
+          "metricas": {
+            "acuracia_campos": 1.0,
+            "f1_transacoes": 1.0,
+            "grounding": 1.0,
+            "consistencia": 1.0,
+            "exato": 1.0
+          },
+          "custo_brl": 0,
+          "latencia_s": 0.00018860003910958767,
+          "tentativas": 1,
+          "falhas_grounding": [],
+          "erro": null
+        }
+      ]
+    },
+    "irpf_a_03": {
+      "tipo": "irpf",
+      "layout": "A",
+      "rodadas": [
+        {
+          "metricas": {
+            "acuracia_campos": 1.0,
+            "f1_transacoes": 1.0,
+            "grounding": 1.0,
+            "consistencia": 1.0,
+            "exato": 1.0
+          },
+          "custo_brl": 0,
+          "latencia_s": 0.00029000011272728443,
+          "tentativas": 1,
+          "falhas_grounding": [],
+          "erro": null
+        }
+      ]
+    },
+    "irpf_a_04": {
+      "tipo": "irpf",
+      "layout": "A",
+      "rodadas": [
+        {
+          "metricas": {
+            "acuracia_campos": 1.0,
+            "f1_transacoes": 1.0,
+            "grounding": 1.0,
+            "consistencia": 1.0,
+            "exato": 1.0
+          },
+          "custo_brl": 0,
+          "latencia_s": 0.00017449993174523115,
+          "tentativas": 1,
+          "falhas_grounding": [],
+          "erro": null
+        }
+      ]
+    },
+    "irpf_b_01": {
+      "tipo": "irpf",
+      "layout": "B",
+      "rodadas": [
+        {
+          "metricas": {
+            "acuracia_campos": 0.0,
+            "f1_transacoes": 0.0,
+            "grounding": 0.0,
+            "consistencia": 0.0,
+            "exato": 0.0
+          },
+          "custo_brl": 0.0,
+          "latencia_s": 0.0,
+          "tentativas": 0,
+          "falhas_grounding": [],
+          "erro": "ErroExtracao: padrão não encontrado: EXERCÍCIO (\\d{4})\\s+ANO-CALENDÁRIO (\\d{4})"
+        }
+      ]
+    },
+    "irpf_b_02": {
+      "tipo": "irpf",
+      "layout": "B",
+      "rodadas": [
+        {
+          "metricas": {
+            "acuracia_campos": 0.0,
+            "f1_transacoes": 0.0,
+            "grounding": 0.0,
+            "consistencia": 0.0,
+            "exato": 0.0
+          },
+          "custo_brl": 0.0,
+          "latencia_s": 0.0,
+          "tentativas": 0,
+          "falhas_grounding": [],
+          "erro": "ErroExtracao: padrão não encontrado: EXERCÍCIO (\\d{4})\\s+ANO-CALENDÁRIO (\\d{4})"
+        }
+      ]
+    }
+  }
+}

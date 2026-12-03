@@ -1,0 +1,19 @@
+# Configuração do gate de release (python -m extrator.evals.gate --config evals/gate.toml)
+
+# Métricas que bloqueiam o deploy se caírem de forma estatisticamente significativa.
+metricas_criticas = ["acuracia_campos", "f1_transacoes", "grounding", "consistencia"]
+
+# Bloqueia quando o limite superior do IC da diferença (candidato - baseline) fica abaixo de -tolerancia.
+tolerancia = 0.0
+confianca = 0.95
+reamostragens = 10000
+
+# Custo por documento é restrição de design: subir mais que isso bloqueia o deploy.
+aumento_max_custo_pct = 25
+
+# Pisos absolutos (média do candidato). Vazio para o baseline regex, que falha no layout B
+# por definição; para o motor Claude use, por exemplo:
+# [minimos]
+# grounding = 0.98
+# consistencia = 0.95
+[minimos]

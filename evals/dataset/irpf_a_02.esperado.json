@@ -1,0 +1,12 @@
+{
+  "titular": "Beatriz Carvalho Dias",
+  "cpf": "886.730.663-44",
+  "exercicio": "2026",
+  "ano_calendario": "2025",
+  "rendimentos_tributaveis": 162242.46,
+  "deducoes": 39584.26,
+  "imposto_devido": 10384.9,
+  "imposto_retido": 11691.27,
+  "saldo_imposto": 1306.37,
+  "resultado": "restituir"
+}

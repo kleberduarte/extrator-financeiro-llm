@@ -1,0 +1,12 @@
+{
+  "titular": "Juliana Ferreira Rocha",
+  "cpf": "787.394.138-88",
+  "exercicio": "2025",
+  "ano_calendario": "2024",
+  "rendimentos_tributaveis": 74344.05,
+  "deducoes": 10352.67,
+  "imposto_devido": 9078.19,
+  "imposto_retido": 12351.37,
+  "saldo_imposto": 3273.18,
+  "resultado": "restituir"
+}

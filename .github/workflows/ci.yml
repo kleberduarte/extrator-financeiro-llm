@@ -1,0 +1,80 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    types: [opened, synchronize, reopened, labeled]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  testes:
+    name: Lint e testes
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run pytest -q
+
+  gate-baseline:
+    name: Gate de avaliação (motor regex, sem custo)
+    needs: testes
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync
+      - name: Executa o dataset
+        run: uv run python -m extrator.evals.executar --motor regex --saida evals/resultados/regex.json
+      - name: Gate estatístico contra a baseline
+        run: >
+          uv run python -m extrator.evals.gate
+          --baseline evals/baselines/regex.json
+          --candidato evals/resultados/regex.json
+          --config evals/gate.toml
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: resultados-regex
+          path: evals/resultados/
+
+  gate-llm:
+    name: Gate de avaliação (Claude)
+    # Custa dinheiro: roda só sob demanda ou em PR com o label "eval-llm".
+    if: >
+      github.event_name == 'workflow_dispatch' ||
+      contains(github.event.pull_request.labels.*.name, 'eval-llm')
+    needs: testes
+    runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      USD_BRL: ${{ vars.USD_BRL || '5.40' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync
+      - name: Verifica pré-requisitos
+        run: |
+          test -n "$ANTHROPIC_API_KEY" || { echo "::error::Secret ANTHROPIC_API_KEY não configurado"; exit 1; }
+          test -f evals/baselines/claude.json || { echo "::error::Sem evals/baselines/claude.json (veja o README)"; exit 1; }
+      - name: Executa o dataset (3 repetições por caso)
+        run: >
+          uv run python -m extrator.evals.executar --motor claude --repeticoes 3
+          --saida evals/resultados/claude.json
+      - name: Gate estatístico contra a baseline
+        run: >
+          uv run python -m extrator.evals.gate
+          --baseline evals/baselines/claude.json
+          --candidato evals/resultados/claude.json
+          --config evals/gate-llm.toml
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: resultados-claude
+          path: evals/resultados/

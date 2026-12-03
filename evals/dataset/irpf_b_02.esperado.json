@@ -1,0 +1,12 @@
+{
+  "titular": "Lucas Andrade Pires",
+  "cpf": "166.487.696-02",
+  "exercicio": "2025",
+  "ano_calendario": "2024",
+  "rendimentos_tributaveis": 42186.6,
+  "deducoes": 6125.07,
+  "imposto_devido": 6360.53,
+  "imposto_retido": 4671.98,
+  "saldo_imposto": 1688.55,
+  "resultado": "pagar"
+}

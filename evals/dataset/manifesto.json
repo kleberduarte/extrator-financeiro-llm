@@ -1,0 +1,100 @@
+[
+  {
+    "id": "extrato_a_01",
+    "tipo": "extrato_bancario",
+    "layout": "A",
+    "pdf": "extrato_a_01.pdf",
+    "esperado": "extrato_a_01.esperado.json"
+  },
+  {
+    "id": "extrato_a_02",
+    "tipo": "extrato_bancario",
+    "layout": "A",
+    "pdf": "extrato_a_02.pdf",
+    "esperado": "extrato_a_02.esperado.json"
+  },
+  {
+    "id": "extrato_a_03",
+    "tipo": "extrato_bancario",
+    "layout": "A",
+    "pdf": "extrato_a_03.pdf",
+    "esperado": "extrato_a_03.esperado.json"
+  },
+  {
+    "id": "extrato_a_04",
+    "tipo": "extrato_bancario",
+    "layout": "A",
+    "pdf": "extrato_a_04.pdf",
+    "esperado": "extrato_a_04.esperado.json"
+  },
+  {
+    "id": "extrato_a_05",
+    "tipo": "extrato_bancario",
+    "layout": "A",
+    "pdf": "extrato_a_05.pdf",
+    "esperado": "extrato_a_05.esperado.json"
+  },
+  {
+    "id": "extrato_b_01",
+    "tipo": "extrato_bancario",
+    "layout": "B",
+    "pdf": "extrato_b_01.pdf",
+    "esperado": "extrato_b_01.esperado.json"
+  },
+  {
+    "id": "extrato_b_02",
+    "tipo": "extrato_bancario",
+    "layout": "B",
+    "pdf": "extrato_b_02.pdf",
+    "esperado": "extrato_b_02.esperado.json"
+  },
+  {
+    "id": "extrato_b_03",
+    "tipo": "extrato_bancario",
+    "layout": "B",
+    "pdf": "extrato_b_03.pdf",
+    "esperado": "extrato_b_03.esperado.json"
+  },
+  {
+    "id": "irpf_a_01",
+    "tipo": "irpf",
+    "layout": "A",
+    "pdf": "irpf_a_01.pdf",
+    "esperado": "irpf_a_01.esperado.json"
+  },
+  {
+    "id": "irpf_a_02",
+    "tipo": "irpf",
+    "layout": "A",
+    "pdf": "irpf_a_02.pdf",
+    "esperado": "irpf_a_02.esperado.json"
+  },
+  {
+    "id": "irpf_a_03",
+    "tipo": "irpf",
+    "layout": "A",
+    "pdf": "irpf_a_03.pdf",
+    "esperado": "irpf_a_03.esperado.json"
+  },
+  {
+    "id": "irpf_a_04",
+    "tipo": "irpf",
+    "layout": "A",
+    "pdf": "irpf_a_04.pdf",
+    "esperado": "irpf_a_04.esperado.json"
+  },
+  {
+    "id": "irpf_b_01",
+    "tipo": "irpf",
+    "layout": "B",
+    "pdf": "irpf_b_01.pdf",
+    "esperado": "irpf_b_01.esperado.json"
+  },
+  {
+    "id": "irpf_b_02",
+    "tipo": "irpf",
+    "layout": "B",
+    "pdf": "irpf_b_02.pdf",
+    "esperado": "irpf_b_02.esperado.json"
+  }
+]

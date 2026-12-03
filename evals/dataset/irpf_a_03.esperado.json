@@ -1,0 +1,12 @@
+{
+  "titular": "Ana Paula Ribeiro",
+  "cpf": "331.994.986-12",
+  "exercicio": "2025",
+  "ano_calendario": "2024",
+  "rendimentos_tributaveis": 187495.29,
+  "deducoes": 38987.26,
+  "imposto_devido": 26375.76,
+  "imposto_retido": 21238.59,
+  "saldo_imposto": 5137.17,
+  "resultado": "pagar"
+}
